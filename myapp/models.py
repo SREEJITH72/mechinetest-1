@@ -7,5 +7,5 @@ class Category(models.model):
 class Food(models.model):
     food_name=models.CharField(max_length=200)
     food_price=models.CharField(max_length=200)
-    food_img=models.ImageField(upload_to=food)
+    food_img=models.ImageField(upload_to="food")
     category=models.ForeignKey(Category,on_delete=models.CASCADE)
