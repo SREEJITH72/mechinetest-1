@@ -11,3 +11,11 @@ def menu_fun(request):
     serializer_obj=FoodSerializers(food_data.data)
     food_json_data=serializer_obj.data
     return Response( food_json_data)
+@api_view(['GET'])
+def singel_food(request,id):
+    food_data=Food.objects.get(id=id)
+    serializer_obj=FoodSerializers(food_data.data)
+    food_json_data=serializer_obj.data
+    return Response( food_json_data)
+
+
